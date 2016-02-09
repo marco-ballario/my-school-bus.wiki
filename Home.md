@@ -1,0 +1,3 @@
+Welcome to the my-school-bus wiki!
+
+![logo.png](https://cloud.githubusercontent.com/assets/15217790/12915393/1fc52712-cf2b-11e5-97c0-a109c566d834.png)
